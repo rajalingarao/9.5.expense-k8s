@@ -19,6 +19,16 @@ kubectl apply -f namespace.yaml
 kubectl delete pods --all -n your-namespace
 ```
 
+
+
+mysql$kubectl exec -it mysql-8b749c7c8-qmfw2 -n expense -- mysql -h mysql -u root -pExpenseApp@1
+
+
+backend$ kubectl exec -it backend-sgfdsmredgs  -n expense -- bash
+opt/server/$ apk add mysql-client
+
+
+
 # Trouble shooting project:
     * To check Kubernetes pods connectivity to databases, you need to verify several things:
 
